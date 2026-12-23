@@ -1,33 +1,75 @@
-<p>
-  <a href="https://github.com/eshalasad19">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=eshalasad19&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227249692%3Fu%3Dd0fc44b7a00bb347ceb75caa5a0542d959927128%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=eshalasad19&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227249692%3Fu%3Dd0fc44b7a00bb347ceb75caa5a0542d959927128%26v%3D4&amp;mode=light" alt="eshalasad19 — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+<div align="center">
 
-<p>
-  <a href="https://github.com/eshalasad19"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@eshalasad19" height="32"></picture></a>
-  <a href="https://github.com/eshalasad19/Coffee-Sales-Dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Coffee-Sales-Dashboard&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Coffee-Sales-Dashboard&amp;mode=light" alt="Coffee-Sales-Dashboard" height="32"></picture></a>
-  <a href="https://github.com/eshalasad19?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=eshalasad19&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A8A&height=180&section=header&text=Eshal%20Asad&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=Full%20Stack%20Developer%20%7C%20MERN%20%C2%B7%20PHP%20%C2%B7%20WordPress&descSize=18&descAlignY=70" width="100%" alt="Eshal Asad, Full Stack Developer" />
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=eshalasad19&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=eshalasad19&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<br/>
 
-<p>
-  <a href="https://github.com/eshalasad19/Coffee-Sales-Dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=0&amp;r=Coffee-Sales-Dashboard&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=0&amp;r=Coffee-Sales-Dashboard&amp;mode=light" alt="Coffee-Sales-Dashboard" width="49%"></picture></a>&nbsp;<a href="https://github.com/eshalasad19/Hotel-Management-System-Enterprise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=1&amp;r=Hotel-Management-System-Enterprise&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=1&amp;r=Hotel-Management-System-Enterprise&amp;mode=light" alt="Hotel-Management-System-Enterprise" width="49%"></picture></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=white)](https://eshalasad.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge)](https://linkedin.com/in/eshal-asad)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eshalasad19@gmail.com)
 
-<p>
-  <a href="https://github.com/eshalasad19/Mobile-Sales-Dashboard-Power-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=2&amp;r=Mobile-Sales-Dashboard-Power-BI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=2&amp;r=Mobile-Sales-Dashboard-Power-BI&amp;mode=light" alt="Mobile-Sales-Dashboard-Power-BI" width="49%"></picture></a>&nbsp;<a href="https://github.com/eshalasad19/Pizza-Sales-Data-Analysis-SQL-Project-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=3&amp;r=Pizza-Sales-Data-Analysis-SQL-Project-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=eshalasad19&amp;skin=blueprint-cad&amp;i=3&amp;r=Pizza-Sales-Data-Analysis-SQL-Project-&amp;mode=light" alt="Pizza-Sales-Data-Analysis-SQL-Project-" width="49%"></picture></a>
-</p>
+</div>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=eshalasad19&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=eshalasad19&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+## About me
 
-<p>
-  <a href="https://github.com/eshalasad19"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=eshalasad19&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=eshalasad19&amp;skin=blueprint-cad&amp;mode=light" alt="eshalasad19's contribution space shooter" width="100%"></picture></a>
-</p>
+I build web apps and business websites with the MERN stack, PHP/MySQL and WordPress. I'm on the Web Core Team at Mentoroid (project-based), and I've completed 10+ freelance projects for clients including those in the UAE, the US and Pakistan.
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=eshalasad19">GitSkins</a></sub>
+I'm looking for a full-time full stack role: remote, hybrid, onsite, or relocation with visa sponsorship.
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,jquery,nodejs,express,php,mongodb,mysql,wordpress,git,github&perline=7&theme=light" alt="HTML, CSS, JavaScript, React, Bootstrap, jQuery, Node.js, Express, PHP, MongoDB, MySQL, WordPress, Git, GitHub" />
+
+<br/><br/>
+
+![Power BI](https://img.shields.io/badge/Power_BI-334155?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-334155?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-334155?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-334155?style=flat-square)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-334155?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT_%26_2FA-334155?style=flat-square)
+
+</div>
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Hotel Management System
+MERN hotel platform with live booking availability, 2FA, 7 user roles and real-time notifications.
+
+[View code](https://github.com/eshalasad19/Hotel-Management-System-Enterprise)
+
+</td>
+<td width="50%" valign="top">
+
+### TrendAura
+PHP/MySQL store with cart, order tracking, three admin roles and an analytics dashboard.
+
+[View code](https://github.com/eshalasad19/TrendAura)
+
+</td>
+</tr>
+</table>
+
+## Client work
+
+- **Luxury real estate platform, Dubai.** Custom WordPress site with property search filters and a five-currency switcher.
+- **Moving company redesign, USA.** Pages for seven services and eleven service areas, with quote requests.
+- **PayYourPhoneBill.com, Pakistan.** Payment portal rebuilt in PHP/MySQL with Admin and Super Admin dashboards.
+
+## Data analysis
+
+| Project | Tools | Code |
+|---|---|---|
+| Coffee Sales Dashboard | Excel, Pivot Tables | [View](https://github.com/eshalasad19/Coffee-Sales-Dashboard) |
+| Pizza Sales Analysis | SQL | [View](https://github.com/eshalasad19/Pizza-Sales-Data-Analysis-SQL-Project-) |
+| Mobile Sales Dashboard | Power BI, DAX | [View](https://github.com/eshalasad19/Mobile-Sales-Dashboard-Power-BI) |
+
+## Certifications
+
+IBM SkillsBuild (AI Fundamentals) · Claude 101 · Deloitte Australia Job Simulation (Forage) · Python Essentials 1 (Cisco) · One Million Prompters (Dubai)
